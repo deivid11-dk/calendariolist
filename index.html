@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disciplina</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📅 Minha Disciplina</h1>
+
+    <div class="card">
+
+        <div class="calendar-header">
+            <button id="prevMonth">◀</button>
+            <h2 id="monthYear"></h2>
+            <button id="nextMonth">▶</button>
+        </div>
+
+        <div class="weekdays">
+            <div>Dom</div>
+            <div>Seg</div>
+            <div>Ter</div>
+            <div>Qua</div>
+            <div>Qui</div>
+            <div>Sex</div>
+            <div>Sáb</div>
+        </div>
+
+        <div id="calendar"></div>
+
+    </div>
+
+    <div class="card">
+
+    <h3>🎉 Feriados do Mês</h3>
+
+    <ul id="holidaysList">
+        <li>Nenhum feriado cadastrado</li>
+    </ul>
+
+</div>
+
+<div class="card">
+
+    <h3>📌 Datas Importantes</h3>
+
+    <input
+        type="date"
+        id="importantDate"
+    >
+
+    <input
+        type="text"
+        id="importantText"
+        placeholder="Ex: Aniversário da mãe"
+    >
+
+    <button id="saveImportantDate">
+        Salvar
+    </button>
+
+    <ul id="importantDatesList"></ul>
+
+</div>
+
+    <div class="card">
+
+        <h3 id="selectedDateTitle">
+            Selecione um dia
+        </h3>
+
+        <div id="habits"></div>
+
+    </div>
+
+    <div class="card">
+
+        <h3>🔥 Estatísticas</h3>
+
+        <p id="completed">
+            Hábitos concluídos hoje: 0
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>💼 Sábados de Hora Extra</h3>
+
+        <label>
+            <input type="checkbox" class="extra" data-id="1">
+            Sábado 1
+        </label>
+
+        <label>
+            <input type="checkbox" class="extra" data-id="2">
+            Sábado 2
+        </label>
+
+        <label>
+            <input type="checkbox" class="extra" data-id="3">
+            Sábado 3
+        </label>
+
+        <label>
+            <input type="checkbox" class="extra" data-id="4">
+            Sábado 4
+        </label>
+
+        <label>
+            <input type="checkbox" class="extra" data-id="5">
+            Sábado 5
+        </label>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
